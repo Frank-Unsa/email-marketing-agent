@@ -1,0 +1,530 @@
+2025-10-01 09:09:28 - main - INFO - ============================================================
+2025-10-01 09:09:28 - main - INFO - 🚀 INICIANDO SISTEMA DE EMAIL MARKETING AGENTIC
+2025-10-01 09:09:28 - main - INFO - ============================================================
+2025-10-01 09:09:28 - main - INFO - 📡 Conectando a servidores MCP...
+2025-10-01 09:09:28 - main - ERROR - ❌ Error durante la inicialización: Connection closed
+2025-10-01 09:09:28 - main - ERROR - ❌ Error crítico: Connection closed
+2025-10-01 09:09:28 - main - INFO - 🛑 Deteniendo sistema...
+2025-10-01 09:09:28 - main - INFO - ✅ Sistema detenido correctamente
+2025-10-01 09:09:28 - main - ERROR - ❌ Error fatal: Connection closed
+2025-10-01 09:18:36 - main - INFO - ============================================================
+2025-10-01 09:18:36 - main - INFO - INICIANDO SISTEMA DE EMAIL MARKETING AGENTIC
+2025-10-01 09:18:36 - main - INFO - ============================================================
+2025-10-01 09:18:36 - main - INFO - Conectando a servidores MCP...
+2025-10-01 09:18:36 - main - ERROR - Error durante la inicialización: Connection closed
+2025-10-01 09:18:36 - main - ERROR - Error crítico: Connection closed
+2025-10-01 09:18:36 - main - INFO - Deteniendo sistema...
+2025-10-01 09:18:36 - main - INFO - Sistema detenido correctamente
+2025-10-01 09:18:36 - main - ERROR - Error fatal: Connection closed
+2025-10-01 10:31:50 - main - INFO - ============================================================
+2025-10-01 10:31:50 - main - INFO - INICIANDO SISTEMA DE EMAIL MARKETING AGENTIC
+2025-10-01 10:31:50 - main - INFO - ============================================================
+2025-10-01 10:31:50 - main - INFO - Conectando a servidores MCP...
+2025-10-01 10:31:52 - main - INFO - Servidores MCP conectados
+2025-10-01 10:31:52 - main - INFO - Inicializando Strategy Manager...
+2025-10-01 10:31:52 - main - INFO - Strategy Manager inicializado
+2025-10-01 10:31:52 - main - INFO - Inicializando Campaign Agent...
+2025-10-01 10:32:00 - main - INFO - Campaign Agent inicializado
+2025-10-01 10:32:00 - main - INFO - Inicializando Scheduler...
+2025-10-01 10:32:05 - main - INFO - Scheduler inicializado
+2025-10-01 10:32:05 - main - INFO - ============================================================
+2025-10-01 10:32:05 - main - INFO - SISTEMA COMPLETAMENTE INICIALIZADO
+2025-10-01 10:32:05 - main - INFO - ============================================================
+2025-10-01 10:32:05 - main - INFO - Sistema en ejecución
+2025-10-01 10:32:05 - main - INFO - Presiona Ctrl+C para detener...
+2025-10-01 10:53:29 - main - INFO - 
+Señal 2 recibida
+2025-10-01 10:53:30 - main - INFO - 
+Señal 2 recibida
+2025-10-01 11:00:05 - main - INFO - ============================================================
+2025-10-01 11:00:05 - main - INFO - INICIANDO SISTEMA DE EMAIL MARKETING AGENTIC
+2025-10-01 11:00:05 - main - INFO - ============================================================
+2025-10-01 11:00:05 - main - INFO - Conectando a servidores MCP...
+2025-10-01 11:00:07 - main - INFO - Servidores MCP conectados
+2025-10-01 11:00:07 - main - INFO - Inicializando Strategy Manager...
+2025-10-01 11:00:07 - main - INFO - Strategy Manager inicializado
+2025-10-01 11:00:07 - main - INFO - Inicializando Campaign Agent...
+2025-10-01 11:00:14 - main - INFO - 
+Señal 2 recibida
+2025-10-01 11:00:14 - main - INFO - 
+Señal 2 recibida
+2025-10-01 17:05:54 - main - INFO - ============================================================
+2025-10-01 17:05:54 - main - INFO - INICIANDO SISTEMA DE EMAIL MARKETING AGENTIC
+2025-10-01 17:05:54 - main - INFO - ============================================================
+2025-10-01 17:05:54 - main - INFO - Conectando a servidores MCP...
+2025-10-01 17:05:57 - main - INFO - Servidores MCP conectados
+2025-10-01 17:05:57 - main - INFO - Inicializando Strategy Manager...
+2025-10-01 17:05:57 - main - INFO - Strategy Manager inicializado
+2025-10-01 17:05:57 - main - INFO - Inicializando Campaign Agent...
+2025-10-01 17:06:04 - main - INFO - Campaign Agent inicializado
+2025-10-01 17:06:04 - main - INFO - Inicializando Scheduler...
+2025-10-01 17:06:07 - main - INFO - Scheduler inicializado
+2025-10-01 17:06:07 - main - INFO - ============================================================
+2025-10-01 17:06:07 - main - INFO - SISTEMA COMPLETAMENTE INICIALIZADO
+2025-10-01 17:06:07 - main - INFO - ============================================================
+2025-10-01 17:06:07 - main - INFO - Sistema en ejecución
+2025-10-01 17:06:07 - main - INFO - Presiona Ctrl+C para detener...
+2025-10-01 17:06:14 - main - INFO - 
+Señal 2 recibida
+2025-10-01 17:06:14 - main - INFO - 
+Señal 2 recibida
+2025-10-01 17:09:30 - main - INFO - ============================================================
+2025-10-01 17:09:30 - main - INFO - INICIANDO SISTEMA DE EMAIL MARKETING AGENTIC
+2025-10-01 17:09:30 - main - INFO - ============================================================
+2025-10-01 17:09:30 - main - INFO - Conectando a servidores MCP...
+2025-10-01 17:09:32 - main - INFO - Servidores MCP conectados
+2025-10-01 17:09:32 - main - INFO - Inicializando Strategy Manager...
+2025-10-01 17:09:32 - main - INFO - Strategy Manager inicializado
+2025-10-01 17:09:32 - main - INFO - Inicializando Campaign Agent...
+2025-10-01 17:09:36 - main - INFO - Campaign Agent inicializado
+2025-10-01 17:09:36 - main - INFO - Inicializando Scheduler...
+2025-10-01 17:09:36 - main - INFO - Scheduler inicializado
+2025-10-01 17:09:36 - main - INFO - ============================================================
+2025-10-01 17:09:36 - main - INFO - SISTEMA COMPLETAMENTE INICIALIZADO
+2025-10-01 17:09:36 - main - INFO - ============================================================
+2025-10-01 17:09:36 - main - INFO - Sistema en ejecución
+2025-10-01 17:09:36 - main - INFO - Presiona Ctrl+C para detener...
+2025-10-01 17:09:47 - main - INFO - 
+Señal 2 recibida
+2025-10-01 17:09:47 - main - INFO - 
+Señal 2 recibida
+2025-10-01 17:12:29 - main - INFO - ============================================================
+2025-10-01 17:12:29 - main - INFO - INICIANDO SISTEMA DE EMAIL MARKETING AGENTIC
+2025-10-01 17:12:29 - main - INFO - ============================================================
+2025-10-01 17:12:29 - main - INFO - Conectando a servidores MCP...
+2025-10-01 17:12:31 - main - INFO - Servidores MCP conectados
+2025-10-01 17:12:31 - main - INFO - Inicializando Strategy Manager...
+2025-10-01 17:12:31 - main - INFO - Strategy Manager inicializado
+2025-10-01 17:12:31 - main - INFO - Inicializando Campaign Agent...
+2025-10-01 17:12:41 - main - INFO - Campaign Agent inicializado
+2025-10-01 17:12:41 - main - INFO - Inicializando Scheduler...
+2025-10-01 17:12:41 - main - INFO - Scheduler inicializado
+2025-10-01 17:12:41 - main - INFO - ============================================================
+2025-10-01 17:12:41 - main - INFO - SISTEMA COMPLETAMENTE INICIALIZADO
+2025-10-01 17:12:41 - main - INFO - ============================================================
+2025-10-01 17:12:41 - main - INFO - Sistema en ejecución
+2025-10-01 17:12:41 - main - INFO - Presiona Ctrl+C para detener...
+2025-10-01 17:31:02 - main - INFO - 
+Señal 2 recibida
+2025-10-01 17:31:02 - main - INFO - 
+Señal 2 recibida
+2025-10-01 17:31:05 - main - INFO - ============================================================
+2025-10-01 17:31:05 - main - INFO - INICIANDO SISTEMA DE EMAIL MARKETING AGENTIC
+2025-10-01 17:31:05 - main - INFO - ============================================================
+2025-10-01 17:31:05 - main - INFO - Conectando a servidores MCP...
+2025-10-01 17:31:07 - main - INFO - Servidores MCP conectados
+2025-10-01 17:31:07 - main - INFO - Inicializando Strategy Manager...
+2025-10-01 17:31:07 - main - INFO - Strategy Manager inicializado
+2025-10-01 17:31:07 - main - INFO - Inicializando Campaign Agent...
+2025-10-01 17:31:16 - main - INFO - Campaign Agent inicializado
+2025-10-01 17:31:16 - main - INFO - Inicializando Scheduler...
+2025-10-01 17:31:16 - main - INFO - Scheduler inicializado
+2025-10-01 17:31:16 - main - INFO - ============================================================
+2025-10-01 17:31:16 - main - INFO - SISTEMA COMPLETAMENTE INICIALIZADO
+2025-10-01 17:31:16 - main - INFO - ============================================================
+2025-10-01 17:31:16 - main - INFO - Sistema en ejecución
+2025-10-01 17:31:16 - main - INFO - Presiona Ctrl+C para detener...
+2025-10-01 17:40:54 - main - INFO - 
+Señal 2 recibida
+2025-10-02 00:41:37 - main - INFO - ============================================================
+2025-10-02 00:41:37 - main - INFO - INICIANDO SISTEMA DE EMAIL MARKETING AGENTIC
+2025-10-02 00:41:37 - main - INFO - ============================================================
+2025-10-02 00:41:37 - main - INFO - Conectando a servidores MCP...
+2025-10-02 00:41:40 - main - INFO - Servidores MCP conectados
+2025-10-02 00:41:40 - main - INFO - Inicializando Strategy Manager...
+2025-10-02 00:41:40 - main - INFO - Strategy Manager inicializado
+2025-10-02 00:41:40 - main - INFO - Inicializando Campaign Agent...
+2025-10-02 00:41:51 - main - INFO - Campaign Agent inicializado
+2025-10-02 00:41:51 - main - INFO - Inicializando Scheduler...
+2025-10-02 00:41:55 - main - INFO - Scheduler inicializado
+2025-10-02 00:41:55 - main - INFO - ============================================================
+2025-10-02 00:41:55 - main - INFO - SISTEMA COMPLETAMENTE INICIALIZADO
+2025-10-02 00:41:55 - main - INFO - ============================================================
+2025-10-02 00:41:55 - main - INFO - Sistema en ejecución
+2025-10-02 00:41:55 - main - INFO - Presiona Ctrl+C para detener...
+2025-10-02 00:53:09 - main - INFO - 
+Señal 2 recibida
+2025-10-02 00:53:12 - main - INFO - ============================================================
+2025-10-02 00:53:12 - main - INFO - INICIANDO SISTEMA DE EMAIL MARKETING AGENTIC
+2025-10-02 00:53:12 - main - INFO - ============================================================
+2025-10-02 00:53:12 - main - INFO - Conectando a servidores MCP...
+2025-10-02 00:53:14 - main - INFO - Servidores MCP conectados
+2025-10-02 00:53:14 - main - INFO - Inicializando Strategy Manager...
+2025-10-02 00:53:14 - main - INFO - Strategy Manager inicializado
+2025-10-02 00:53:14 - main - INFO - Inicializando Campaign Agent...
+2025-10-02 00:53:23 - main - INFO - Campaign Agent inicializado
+2025-10-02 00:53:23 - main - INFO - Inicializando Scheduler...
+2025-10-02 00:53:23 - main - INFO - Scheduler inicializado
+2025-10-02 00:53:23 - main - INFO - ============================================================
+2025-10-02 00:53:23 - main - INFO - SISTEMA COMPLETAMENTE INICIALIZADO
+2025-10-02 00:53:23 - main - INFO - ============================================================
+2025-10-02 00:53:23 - main - INFO - Sistema en ejecución
+2025-10-02 00:53:23 - main - INFO - Presiona Ctrl+C para detener...
+2025-10-02 00:55:55 - main - INFO - 
+Señal 2 recibida
+2025-10-02 00:55:55 - main - INFO - 
+Señal 2 recibida
+2025-10-02 00:56:01 - main - INFO - ============================================================
+2025-10-02 00:56:01 - main - INFO - INICIANDO SISTEMA DE EMAIL MARKETING AGENTIC
+2025-10-02 00:56:01 - main - INFO - ============================================================
+2025-10-02 00:56:01 - main - INFO - Conectando a servidores MCP...
+2025-10-02 00:56:03 - main - INFO - Servidores MCP conectados
+2025-10-02 00:56:03 - main - INFO - Inicializando Strategy Manager...
+2025-10-02 00:56:03 - main - INFO - Strategy Manager inicializado
+2025-10-02 00:56:03 - main - INFO - Inicializando Campaign Agent...
+2025-10-02 00:56:12 - main - INFO - Campaign Agent inicializado
+2025-10-02 00:56:12 - main - INFO - Inicializando Scheduler...
+2025-10-02 00:56:12 - main - INFO - Scheduler inicializado
+2025-10-02 00:56:12 - main - INFO - ============================================================
+2025-10-02 00:56:12 - main - INFO - SISTEMA COMPLETAMENTE INICIALIZADO
+2025-10-02 00:56:12 - main - INFO - ============================================================
+2025-10-02 00:56:12 - main - INFO - Sistema en ejecución
+2025-10-02 00:56:12 - main - INFO - Presiona Ctrl+C para detener...
+2025-10-02 00:58:33 - main - INFO - 
+Señal 2 recibida
+2025-10-02 00:58:33 - main - INFO - 
+Señal 2 recibida
+2025-10-02 08:31:34 - main - INFO - ============================================================
+2025-10-02 08:31:34 - main - INFO - INICIANDO SISTEMA DE EMAIL MARKETING AGENTIC
+2025-10-02 08:31:34 - main - INFO - ============================================================
+2025-10-02 08:31:34 - main - INFO - Conectando a servidores MCP...
+2025-10-02 08:31:36 - main - INFO - Servidores MCP conectados
+2025-10-02 08:31:36 - main - INFO - Inicializando Strategy Manager...
+2025-10-02 08:31:36 - main - INFO - Strategy Manager inicializado
+2025-10-02 08:31:36 - main - INFO - Inicializando Campaign Agent...
+2025-10-02 08:31:44 - main - INFO - Campaign Agent inicializado
+2025-10-02 08:31:44 - main - INFO - Inicializando Scheduler...
+2025-10-02 08:31:46 - main - INFO - Scheduler inicializado
+2025-10-02 08:31:46 - main - INFO - ============================================================
+2025-10-02 08:31:46 - main - INFO - SISTEMA COMPLETAMENTE INICIALIZADO
+2025-10-02 08:31:46 - main - INFO - ============================================================
+2025-10-02 08:31:46 - main - INFO - Sistema en ejecución
+2025-10-02 08:31:46 - main - INFO - Presiona Ctrl+C para detener...
+2025-10-02 08:32:40 - main - INFO - 
+Señal 2 recibida
+2025-10-02 08:32:41 - main - INFO - 
+Señal 2 recibida
+2025-10-02 08:36:45 - main - INFO - ============================================================
+2025-10-02 08:36:45 - main - INFO - INICIANDO SISTEMA DE EMAIL MARKETING AGENTIC
+2025-10-02 08:36:45 - main - INFO - ============================================================
+2025-10-02 08:36:45 - main - INFO - Conectando a servidores MCP...
+2025-10-02 08:36:48 - main - INFO - Servidores MCP conectados
+2025-10-02 08:36:48 - main - INFO - Inicializando Strategy Manager...
+2025-10-02 08:36:48 - main - INFO - Strategy Manager inicializado
+2025-10-02 08:36:48 - main - INFO - Inicializando Campaign Agent...
+2025-10-02 08:36:55 - main - INFO - Campaign Agent inicializado
+2025-10-02 08:36:55 - main - INFO - Inicializando Scheduler...
+2025-10-02 08:36:55 - main - INFO - Scheduler inicializado
+2025-10-02 08:36:55 - main - INFO - ============================================================
+2025-10-02 08:36:55 - main - INFO - SISTEMA COMPLETAMENTE INICIALIZADO
+2025-10-02 08:36:55 - main - INFO - ============================================================
+2025-10-02 08:36:55 - main - INFO - Sistema en ejecución
+2025-10-02 08:36:55 - main - INFO - Presiona Ctrl+C para detener...
+2025-10-02 08:37:59 - main - INFO - 
+Señal 2 recibida
+2025-10-02 08:37:59 - main - INFO - 
+Señal 2 recibida
+2025-10-02 08:42:29 - main - INFO - ============================================================
+2025-10-02 08:42:29 - main - INFO - INICIANDO SISTEMA DE EMAIL MARKETING AGENTIC
+2025-10-02 08:42:29 - main - INFO - ============================================================
+2025-10-02 08:42:29 - main - INFO - Conectando a servidores MCP...
+2025-10-02 08:42:35 - main - INFO - Servidores MCP conectados
+2025-10-02 08:42:35 - main - INFO - Inicializando Strategy Manager...
+2025-10-02 08:42:35 - main - INFO - Strategy Manager inicializado
+2025-10-02 08:42:35 - main - INFO - Inicializando Campaign Agent...
+2025-10-02 08:42:43 - main - INFO - Campaign Agent inicializado
+2025-10-02 08:42:43 - main - INFO - Inicializando Scheduler...
+2025-10-02 08:42:43 - main - INFO - Scheduler inicializado
+2025-10-02 08:42:43 - main - INFO - ============================================================
+2025-10-02 08:42:43 - main - INFO - SISTEMA COMPLETAMENTE INICIALIZADO
+2025-10-02 08:42:43 - main - INFO - ============================================================
+2025-10-02 08:42:43 - main - INFO - Sistema en ejecución
+2025-10-02 08:42:43 - main - INFO - Presiona Ctrl+C para detener...
+2025-10-02 08:43:09 - main - INFO - 
+Señal 2 recibida
+2025-10-02 08:43:09 - main - INFO - 
+Señal 2 recibida
+2025-10-02 08:44:46 - main - INFO - ============================================================
+2025-10-02 08:44:46 - main - INFO - INICIANDO SISTEMA DE EMAIL MARKETING AGENTIC
+2025-10-02 08:44:46 - main - INFO - ============================================================
+2025-10-02 08:44:46 - main - INFO - Conectando a servidores MCP...
+2025-10-02 08:44:49 - main - INFO - Servidores MCP conectados
+2025-10-02 08:44:49 - main - INFO - Inicializando Strategy Manager...
+2025-10-02 08:44:49 - main - INFO - Strategy Manager inicializado
+2025-10-02 08:44:49 - main - INFO - Inicializando Campaign Agent...
+2025-10-02 08:44:57 - main - INFO - Campaign Agent inicializado
+2025-10-02 08:44:57 - main - INFO - Inicializando Scheduler...
+2025-10-02 08:44:57 - main - INFO - Scheduler inicializado
+2025-10-02 08:44:57 - main - INFO - ============================================================
+2025-10-02 08:44:57 - main - INFO - SISTEMA COMPLETAMENTE INICIALIZADO
+2025-10-02 08:44:57 - main - INFO - ============================================================
+2025-10-02 08:44:57 - main - INFO - Sistema en ejecución
+2025-10-02 08:44:57 - main - INFO - Presiona Ctrl+C para detener...
+2025-10-02 08:47:15 - main - INFO - 
+Señal 2 recibida
+2025-10-02 08:47:16 - main - INFO - 
+Señal 2 recibida
+2025-10-02 08:57:46 - main - INFO - ============================================================
+2025-10-02 08:57:46 - main - INFO - INICIANDO SISTEMA DE EMAIL MARKETING AGENTIC
+2025-10-02 08:57:46 - main - INFO - ============================================================
+2025-10-02 08:57:46 - main - INFO - Conectando a servidores MCP...
+2025-10-02 08:57:49 - main - INFO - Servidores MCP conectados
+2025-10-02 08:57:49 - main - INFO - Inicializando Strategy Manager...
+2025-10-02 08:57:49 - main - INFO - Strategy Manager inicializado
+2025-10-02 08:57:49 - main - INFO - Inicializando Campaign Agent...
+2025-10-02 08:57:59 - main - INFO - Campaign Agent inicializado
+2025-10-02 08:57:59 - main - INFO - Inicializando Scheduler...
+2025-10-02 08:57:59 - main - INFO - Scheduler inicializado
+2025-10-02 08:57:59 - main - INFO - ============================================================
+2025-10-02 08:57:59 - main - INFO - SISTEMA COMPLETAMENTE INICIALIZADO
+2025-10-02 08:57:59 - main - INFO - ============================================================
+2025-10-02 08:57:59 - main - INFO - Sistema en ejecución
+2025-10-02 08:57:59 - main - INFO - Presiona Ctrl+C para detener...
+2025-10-02 10:00:14 - main - INFO - 
+Señal 2 recibida
+2025-10-02 10:00:15 - main - INFO - 
+Señal 2 recibida
+2025-10-02 15:34:27 - main - INFO - ============================================================
+2025-10-02 15:34:27 - main - INFO - INICIANDO SISTEMA DE EMAIL MARKETING AGENTIC
+2025-10-02 15:34:27 - main - INFO - ============================================================
+2025-10-02 15:34:27 - main - INFO - Conectando a servidores MCP...
+2025-10-02 15:34:35 - main - INFO - Servidores MCP conectados
+2025-10-02 15:34:35 - main - INFO - Inicializando Strategy Manager...
+2025-10-02 15:34:35 - main - INFO - Strategy Manager inicializado
+2025-10-02 15:34:35 - main - INFO - Inicializando Campaign Agent...
+2025-10-02 15:34:44 - main - INFO - Campaign Agent inicializado
+2025-10-02 15:34:44 - main - INFO - Inicializando Scheduler...
+2025-10-02 15:34:48 - main - INFO - Scheduler inicializado
+2025-10-02 15:34:48 - main - INFO - ============================================================
+2025-10-02 15:34:48 - main - INFO - SISTEMA COMPLETAMENTE INICIALIZADO
+2025-10-02 15:34:48 - main - INFO - ============================================================
+2025-10-02 15:34:48 - main - INFO - Sistema en ejecución
+2025-10-02 15:34:48 - main - INFO - Presiona Ctrl+C para detener...
+2025-10-02 15:49:21 - main - INFO - 
+Señal 2 recibida
+2025-10-02 16:01:07 - main - INFO - ============================================================
+2025-10-02 16:01:07 - main - INFO - INICIANDO SISTEMA DE EMAIL MARKETING AGENTIC
+2025-10-02 16:01:07 - main - INFO - ============================================================
+2025-10-02 16:01:07 - main - INFO - Conectando a servidores MCP...
+2025-10-02 16:01:09 - main - INFO - Servidores MCP conectados
+2025-10-02 16:01:09 - main - INFO - Inicializando Strategy Manager...
+2025-10-02 16:01:09 - main - INFO - Strategy Manager inicializado
+2025-10-02 16:01:09 - main - INFO - Inicializando Campaign Agent...
+2025-10-02 16:01:18 - main - INFO - Campaign Agent inicializado
+2025-10-02 16:01:18 - main - INFO - Inicializando Scheduler...
+2025-10-02 16:01:18 - main - INFO - Scheduler inicializado
+2025-10-02 16:01:18 - main - INFO - ============================================================
+2025-10-02 16:01:18 - main - INFO - SISTEMA COMPLETAMENTE INICIALIZADO
+2025-10-02 16:01:18 - main - INFO - ============================================================
+2025-10-02 16:01:18 - main - INFO - Sistema en ejecución
+2025-10-02 16:01:18 - main - INFO - Presiona Ctrl+C para detener...
+2025-10-02 16:18:29 - main - INFO - 
+Señal 2 recibida
+2025-10-03 16:03:43 - main - INFO - ============================================================
+2025-10-03 16:03:43 - main - INFO - INICIANDO SISTEMA DE EMAIL MARKETING AGENTIC
+2025-10-03 16:03:43 - main - INFO - ============================================================
+2025-10-03 16:03:43 - main - INFO - Conectando a servidores MCP...
+2025-10-03 16:03:49 - main - INFO - Servidores MCP conectados
+2025-10-03 16:03:49 - main - INFO - Inicializando Strategy Manager...
+2025-10-03 16:03:49 - main - INFO - Strategy Manager inicializado
+2025-10-03 16:03:49 - main - INFO - Inicializando Campaign Agent...
+2025-10-03 16:04:00 - main - INFO - Campaign Agent inicializado
+2025-10-03 16:04:00 - main - INFO - Inicializando Scheduler...
+2025-10-03 16:04:05 - main - INFO - Scheduler inicializado
+2025-10-03 16:04:05 - main - INFO - ============================================================
+2025-10-03 16:04:05 - main - INFO - SISTEMA COMPLETAMENTE INICIALIZADO
+2025-10-03 16:04:05 - main - INFO - ============================================================
+2025-10-03 16:04:05 - main - INFO - Sistema en ejecución
+2025-10-03 16:04:05 - main - INFO - Presiona Ctrl+C para detener...
+2025-10-03 16:08:58 - main - INFO - 
+Señal 2 recibida
+2025-10-03 16:08:58 - main - INFO - 
+Señal 2 recibida
+2025-10-03 16:14:47 - main - INFO - ============================================================
+2025-10-03 16:14:47 - main - INFO - INICIANDO SISTEMA DE EMAIL MARKETING AGENTIC
+2025-10-03 16:14:47 - main - INFO - ============================================================
+2025-10-03 16:14:47 - main - INFO - Conectando a servidores MCP...
+2025-10-03 16:14:50 - main - INFO - Servidores MCP conectados
+2025-10-03 16:14:50 - main - INFO - Inicializando Strategy Manager...
+2025-10-03 16:14:50 - main - INFO - Strategy Manager inicializado
+2025-10-03 16:14:50 - main - INFO - Inicializando Campaign Agent...
+2025-10-03 16:14:59 - main - INFO - Campaign Agent inicializado
+2025-10-03 16:14:59 - main - INFO - Inicializando Scheduler...
+2025-10-03 16:14:59 - main - INFO - Scheduler inicializado
+2025-10-03 16:14:59 - main - INFO - ============================================================
+2025-10-03 16:14:59 - main - INFO - SISTEMA COMPLETAMENTE INICIALIZADO
+2025-10-03 16:14:59 - main - INFO - ============================================================
+2025-10-03 16:14:59 - main - INFO - Sistema en ejecución
+2025-10-03 16:14:59 - main - INFO - Presiona Ctrl+C para detener...
+2025-10-03 16:26:14 - main - INFO - 
+Señal 2 recibida
+2025-10-03 16:26:14 - main - INFO - 
+Señal 2 recibida
+2025-10-03 16:34:56 - main - INFO - ============================================================
+2025-10-03 16:34:56 - main - INFO - INICIANDO SISTEMA DE EMAIL MARKETING AGENTIC
+2025-10-03 16:34:56 - main - INFO - ============================================================
+2025-10-03 16:34:56 - main - INFO - Conectando a servidores MCP...
+2025-10-03 16:35:00 - main - INFO - Servidores MCP conectados
+2025-10-03 16:35:00 - main - INFO - Inicializando Strategy Manager...
+2025-10-03 16:35:00 - main - INFO - Strategy Manager inicializado
+2025-10-03 16:35:00 - main - INFO - Inicializando Campaign Agent...
+2025-10-03 16:35:13 - main - INFO - Campaign Agent inicializado
+2025-10-03 16:35:13 - main - INFO - Inicializando Scheduler...
+2025-10-03 16:35:14 - main - INFO - Scheduler inicializado
+2025-10-03 16:35:14 - main - INFO - ============================================================
+2025-10-03 16:35:14 - main - INFO - SISTEMA COMPLETAMENTE INICIALIZADO
+2025-10-03 16:35:14 - main - INFO - ============================================================
+2025-10-03 16:35:14 - main - INFO - Sistema en ejecución
+2025-10-03 16:35:14 - main - INFO - Presiona Ctrl+C para detener...
+2025-10-03 16:39:52 - main - INFO - 
+Señal 2 recibida
+2025-10-03 17:04:16 - main - INFO - ============================================================
+2025-10-03 17:04:16 - main - INFO - INICIANDO SISTEMA DE EMAIL MARKETING AGENTIC
+2025-10-03 17:04:16 - main - INFO - ============================================================
+2025-10-03 17:04:16 - main - INFO - Conectando a servidores MCP...
+2025-10-03 17:04:19 - main - INFO - Servidores MCP conectados
+2025-10-03 17:04:19 - main - INFO - Inicializando Strategy Manager...
+2025-10-03 17:04:19 - main - INFO - Strategy Manager inicializado
+2025-10-03 17:04:19 - main - INFO - Inicializando Campaign Agent...
+2025-10-03 17:04:28 - main - INFO - Campaign Agent inicializado
+2025-10-03 17:04:28 - main - INFO - Inicializando Scheduler...
+2025-10-03 17:04:28 - main - INFO - Scheduler inicializado
+2025-10-03 17:04:28 - main - INFO - ============================================================
+2025-10-03 17:04:28 - main - INFO - SISTEMA COMPLETAMENTE INICIALIZADO
+2025-10-03 17:04:28 - main - INFO - ============================================================
+2025-10-03 17:04:28 - main - INFO - Sistema en ejecución
+2025-10-03 17:04:28 - main - INFO - Presiona Ctrl+C para detener...
+2025-10-03 17:20:15 - main - INFO - 
+Señal 2 recibida
+2025-10-03 17:20:15 - main - INFO - 
+Señal 2 recibida
+2025-10-03 17:21:50 - main - INFO - ============================================================
+2025-10-03 17:21:50 - main - INFO - INICIANDO SISTEMA DE EMAIL MARKETING AGENTIC
+2025-10-03 17:21:50 - main - INFO - ============================================================
+2025-10-03 17:21:50 - main - INFO - Conectando a servidores MCP...
+2025-10-03 17:21:53 - main - INFO - Servidores MCP conectados
+2025-10-03 17:21:53 - main - INFO - Inicializando Strategy Manager...
+2025-10-03 17:21:53 - main - INFO - Strategy Manager inicializado
+2025-10-03 17:21:53 - main - INFO - Inicializando Campaign Agent...
+2025-10-03 17:22:02 - main - INFO - Campaign Agent inicializado
+2025-10-03 17:22:02 - main - INFO - Inicializando Scheduler...
+2025-10-03 17:22:02 - main - INFO - Scheduler inicializado
+2025-10-03 17:22:02 - main - INFO - ============================================================
+2025-10-03 17:22:02 - main - INFO - SISTEMA COMPLETAMENTE INICIALIZADO
+2025-10-03 17:22:02 - main - INFO - ============================================================
+2025-10-03 17:22:02 - main - INFO - Sistema en ejecución
+2025-10-03 17:22:02 - main - INFO - Presiona Ctrl+C para detener...
+2025-10-03 18:04:36 - main - INFO - 
+Señal 2 recibida
+2025-10-03 18:04:36 - main - INFO - 
+Señal 2 recibida
+2025-10-03 18:05:39 - main - INFO - ============================================================
+2025-10-03 18:05:39 - main - INFO - INICIANDO SISTEMA DE EMAIL MARKETING AGENTIC
+2025-10-03 18:05:39 - main - INFO - ============================================================
+2025-10-03 18:05:39 - main - INFO - Conectando a servidores MCP...
+2025-10-03 18:05:41 - main - INFO - Servidores MCP conectados
+2025-10-03 18:05:41 - main - INFO - Inicializando Strategy Manager...
+2025-10-03 18:05:41 - main - INFO - Strategy Manager inicializado
+2025-10-03 18:05:41 - main - INFO - Inicializando Campaign Agent...
+2025-10-03 18:05:50 - main - INFO - Campaign Agent inicializado
+2025-10-03 18:05:50 - main - INFO - Inicializando Scheduler...
+2025-10-03 18:05:50 - main - INFO - Scheduler inicializado
+2025-10-03 18:05:50 - main - INFO - ============================================================
+2025-10-03 18:05:50 - main - INFO - SISTEMA COMPLETAMENTE INICIALIZADO
+2025-10-03 18:05:50 - main - INFO - ============================================================
+2025-10-03 18:05:50 - main - INFO - Sistema en ejecución
+2025-10-03 18:05:50 - main - INFO - Presiona Ctrl+C para detener...
+2025-10-03 18:06:44 - main - INFO - 
+Señal 2 recibida
+2025-10-03 18:52:47 - main - INFO - ============================================================
+2025-10-03 18:52:47 - main - INFO - INICIANDO SISTEMA DE EMAIL MARKETING AGENTIC
+2025-10-03 18:52:47 - main - INFO - ============================================================
+2025-10-03 18:52:47 - main - INFO - Conectando a servidores MCP...
+2025-10-03 18:52:50 - main - INFO - Servidores MCP conectados
+2025-10-03 18:52:50 - main - INFO - Inicializando Strategy Manager...
+2025-10-03 18:52:50 - main - INFO - Strategy Manager inicializado
+2025-10-03 18:52:50 - main - INFO - Inicializando Campaign Agent...
+2025-10-03 18:52:59 - main - INFO - Campaign Agent inicializado
+2025-10-03 18:52:59 - main - INFO - Inicializando Scheduler...
+2025-10-03 18:52:59 - main - INFO - Scheduler inicializado
+2025-10-03 18:52:59 - main - INFO - ============================================================
+2025-10-03 18:52:59 - main - INFO - SISTEMA COMPLETAMENTE INICIALIZADO
+2025-10-03 18:52:59 - main - INFO - ============================================================
+2025-10-03 18:52:59 - main - INFO - Sistema en ejecución
+2025-10-03 18:52:59 - main - INFO - Presiona Ctrl+C para detener...
+2025-10-03 18:55:46 - main - INFO - 
+Señal 2 recibida
+2025-10-03 19:16:14 - main - INFO - ============================================================
+2025-10-03 19:16:14 - main - INFO - INICIANDO SISTEMA DE EMAIL MARKETING AGENTIC
+2025-10-03 19:16:14 - main - INFO - ============================================================
+2025-10-03 19:16:14 - main - INFO - Conectando a servidores MCP...
+2025-10-03 19:16:17 - main - INFO - Servidores MCP conectados
+2025-10-03 19:16:17 - main - INFO - Inicializando Strategy Manager...
+2025-10-03 19:16:17 - main - INFO - Strategy Manager inicializado
+2025-10-03 19:16:17 - main - INFO - Inicializando Campaign Agent...
+2025-10-03 19:16:26 - main - INFO - Campaign Agent inicializado
+2025-10-03 19:16:26 - main - INFO - Inicializando Scheduler...
+2025-10-03 19:16:26 - main - INFO - Scheduler inicializado
+2025-10-03 19:16:26 - main - INFO - ============================================================
+2025-10-03 19:16:26 - main - INFO - SISTEMA COMPLETAMENTE INICIALIZADO
+2025-10-03 19:16:26 - main - INFO - ============================================================
+2025-10-03 19:16:26 - main - INFO - Sistema en ejecución
+2025-10-03 19:16:26 - main - INFO - Presiona Ctrl+C para detener...
+2025-10-03 19:38:09 - main - INFO - 
+Señal 2 recibida
+2025-10-03 19:42:07 - main - INFO - ============================================================
+2025-10-03 19:42:07 - main - INFO - INICIANDO SISTEMA DE EMAIL MARKETING AGENTIC
+2025-10-03 19:42:07 - main - INFO - ============================================================
+2025-10-03 19:42:07 - main - INFO - Conectando a servidores MCP...
+2025-10-03 19:42:09 - main - INFO - Servidores MCP conectados
+2025-10-03 19:42:09 - main - INFO - Inicializando Strategy Manager...
+2025-10-03 19:42:09 - main - INFO - Strategy Manager inicializado
+2025-10-03 19:42:09 - main - INFO - Inicializando Campaign Agent...
+2025-10-03 19:42:19 - main - INFO - Campaign Agent inicializado
+2025-10-03 19:42:19 - main - INFO - Inicializando Scheduler...
+2025-10-03 19:42:19 - main - INFO - Scheduler inicializado
+2025-10-03 19:42:19 - main - INFO - ============================================================
+2025-10-03 19:42:19 - main - INFO - SISTEMA COMPLETAMENTE INICIALIZADO
+2025-10-03 19:42:19 - main - INFO - ============================================================
+2025-10-03 19:42:19 - main - INFO - Sistema en ejecución
+2025-10-03 19:42:19 - main - INFO - Presiona Ctrl+C para detener...
+2025-10-03 20:06:43 - main - INFO - 
+Señal 2 recibida
+2025-10-03 20:15:57 - main - INFO - ============================================================
+2025-10-03 20:15:57 - main - INFO - INICIANDO SISTEMA DE EMAIL MARKETING AGENTIC
+2025-10-03 20:15:57 - main - INFO - ============================================================
+2025-10-03 20:15:57 - main - INFO - Conectando a servidores MCP...
+2025-10-03 20:16:01 - main - INFO - Servidores MCP conectados
+2025-10-03 20:16:01 - main - INFO - Inicializando Strategy Manager...
+2025-10-03 20:16:01 - main - INFO - Strategy Manager inicializado
+2025-10-03 20:16:01 - main - INFO - Inicializando Campaign Agent...
+2025-10-03 20:16:10 - main - INFO - Campaign Agent inicializado
+2025-10-03 20:16:10 - main - INFO - Inicializando Scheduler...
+2025-10-03 20:16:11 - main - INFO - Scheduler inicializado
+2025-10-03 20:16:11 - main - INFO - ============================================================
+2025-10-03 20:16:11 - main - INFO - SISTEMA COMPLETAMENTE INICIALIZADO
+2025-10-03 20:16:11 - main - INFO - ============================================================
+2025-10-03 20:16:11 - main - INFO - Sistema en ejecución
+2025-10-03 20:16:11 - main - INFO - Presiona Ctrl+C para detener...
+2025-10-03 20:35:44 - main - INFO - 
+Señal 2 recibida
+2025-10-03 20:43:35 - main - INFO - ============================================================
+2025-10-03 20:43:35 - main - INFO - INICIANDO SISTEMA DE EMAIL MARKETING AGENTIC
+2025-10-03 20:43:35 - main - INFO - ============================================================
+2025-10-03 20:43:35 - main - INFO - Conectando a servidores MCP...
+2025-10-03 20:43:39 - main - INFO - Servidores MCP conectados
+2025-10-03 20:43:39 - main - INFO - Inicializando Strategy Manager...
+2025-10-03 20:43:39 - main - INFO - Strategy Manager inicializado
+2025-10-03 20:43:39 - main - INFO - Inicializando Campaign Agent...
+2025-10-03 20:43:51 - main - INFO - Campaign Agent inicializado
+2025-10-03 20:43:51 - main - INFO - Inicializando Scheduler...
+2025-10-03 20:43:51 - main - INFO - Scheduler inicializado
+2025-10-03 20:43:51 - main - INFO - ============================================================
+2025-10-03 20:43:51 - main - INFO - SISTEMA COMPLETAMENTE INICIALIZADO
+2025-10-03 20:43:51 - main - INFO - ============================================================
+2025-10-03 20:43:51 - main - INFO - Sistema en ejecución
+2025-10-03 20:43:51 - main - INFO - Presiona Ctrl+C para detener...
+2025-10-04 00:10:59 - main - INFO - 
+Señal 2 recibida
+2025-10-04 00:10:59 - main - INFO - 
+Señal 2 recibida
