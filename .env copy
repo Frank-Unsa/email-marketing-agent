@@ -1,0 +1,28 @@
+# MySQL Database Configuration
+MYSQL_HOST=localhost
+MYSQL_PORT=
+MYSQL_USER=
+MYSQL_PASSWORD=
+MYSQL_DATABASE=marketing_db
+MYSQL_CHARSET=utf8mb4
+
+# Mailrelay API Configuration
+MAILRELAY_API_KEY= tu_api_key_de_openai_aqui
+MAILRELAY_SUBDOMAIN=promolider3
+
+
+# OpenAI Configuration (opcional, si usas LLM)
+OPENAI_API_KEY=tu_api_key_de_openai_aqui
+# Scheduler Configuration
+SYNC_NEW_SUBSCRIBERS_INTERVAL=300  # 5 minutos
+PROCESS_SENDS_INTERVAL=60          # 1 minuto
+UPDATE_INTERACTIONS_INTERVAL=600   # 10 minutos
+CHECK_EXPIRED_INTERVAL=1800        # 30 minutos
+
+# Email Sending Configuration
+DEFAULT_SEND_HOUR=8                # Hora predeterminada para envíos (8 AM)
+TIMEZONE=America/Mexico_City       # Zona horaria
+
+# Logging
+LOG_LEVEL=INFO
+LOG_FILE=logs/agent.log
