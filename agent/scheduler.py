@@ -24,6 +24,7 @@ class Scheduler:
         self.send_interval = int(os.getenv('PROCESS_SENDS_INTERVAL', 60))
         self.update_interval = int(os.getenv('UPDATE_INTERACTIONS_INTERVAL', 600))
         self.expired_interval = int(os.getenv('CHECK_EXPIRED_INTERVAL', 1800))
+        self.individual_groups_interval = int(os.getenv('PROCESS_INDIVIDUAL_GROUPS_INTERVAL', 600))
         self.default_send_hour = int(os.getenv('DEFAULT_SEND_HOUR', 8))
         self.timezone = pytz.timezone(os.getenv('TIMEZONE', 'America/Mexico_City'))
     
@@ -54,6 +55,11 @@ class Scheduler:
                 self.check_expired_newsletters,
                 self.expired_interval,
                 "Verificar boletines expirados"
+            )),
+            asyncio.create_task(self._run_periodic_task(
+                self.process_individual_groups,
+                self.individual_groups_interval,
+                "Procesar grupos individuales"
             ))
         ]
         
@@ -96,6 +102,11 @@ class Scheduler:
         logger.debug("Verificando nuevos suscriptores...")
         await self.campaign_agent.sync_new_subscribers()
         await self.campaign_agent.check_unsubscribes()
+    
+    async def process_individual_groups(self):
+        """Procesar grupos de masterclass y crear grupos individuales"""
+        logger.debug("Procesando grupos individuales...")
+        await self.campaign_agent.process_individual_groups()
     
     async def process_pending_sends(self):
         """Procesar envíos de boletines pendientes"""

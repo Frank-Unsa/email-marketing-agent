@@ -3,6 +3,7 @@ from typing import Dict, List, Any, Optional
 from datetime import datetime
 import json
 from client.mcp_client import MCPClient
+from agent.individual_groups_manager import IndividualGroupsManager
 from utils.logger import setup_logger
 
 logger = setup_logger("campaign_agent")
@@ -571,4 +572,45 @@ class CampaignAgent:
         except Exception as e:
             logger.error(f"Error creando estrategia: {str(e)}")
             raise
+
+    # ------------------
+    # Procesar grupos individuales
+    # ------------------
+    
+    async def process_individual_groups(self):
+        """Procesar grupos de masterclass y crear grupos individuales"""
+        logger.info("Procesando grupos individuales...")
+        
+        try:
+            # Crear gestor de grupos individuales
+            individual_manager = IndividualGroupsManager(self.mcp)
+            
+            # Procesar todos los grupos de masterclass
+            stats = await individual_manager.process_all_masterclass_groups()
+            
+            # Registrar en logs
+            await self._log_action(
+                accion="procesar_grupos_individuales",
+                nivel="info",
+                tipo="sync",
+                detalles=f"Procesados {stats['grupos_procesados']} grupos, "
+                        f"creados {stats['grupos_individuales_creados']} grupos individuales, "
+                        f"configurados {stats['suscriptores_movidos']} suscriptores",
+                exitoso=stats['errores'] == 0
+            )
+            
+            logger.info(
+                f"✅ Proceso completado: {stats['suscriptores_movidos']} suscriptores configurados"
+            )
+            
+        except Exception as e:
+            logger.error(f"Error procesando grupos individuales: {str(e)}")
+            await self._log_action(
+                accion="procesar_grupos_individuales",
+                nivel="error",
+                tipo="sync",
+                detalles=str(e),
+                exitoso=False,
+                error_mensaje=str(e)
+            )
 

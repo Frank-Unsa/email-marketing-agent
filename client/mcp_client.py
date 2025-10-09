@@ -307,6 +307,27 @@ class MCPClient:
         )
         return self._parse_tool_result(result)
     
+    async def mailrelay_update_subscriber(
+        self,
+        subscriber_id: int,
+        group_ids: List[int] = None,
+        **other_fields
+    ) -> Dict:
+        """Actualizar un suscriptor en Mailrelay"""
+        if not self.mailrelay_session:
+            raise RuntimeError("Mailrelay MCP no está conectado")
+        
+        params = {"subscriber_id": subscriber_id}
+        if group_ids is not None:
+            params["group_ids"] = group_ids
+        params.update(other_fields)
+        
+        result = await self.mailrelay_session.call_tool(
+            "update_subscriber",
+            params
+        )
+        return self._parse_tool_result(result)
+    
     # ==========================================
     # UTILIDADES
     # ==========================================
